@@ -4,13 +4,13 @@ export const camps = [
   { id: 'tamarind', name: 'Tamarind Camp' },
 ]
 
-const dish = (id, name, description, calories, protein, carbs, fat, votes, image) => ({
-  id, name, description, calories, protein, carbs, fat, votes, image,
+const dish = (id, name, description, calories, protein, carbs, fat, votes) => ({
+  id, name, description, calories, protein, carbs, fat, votes,
 })
 
-const chicken = dish('chicken', 'Hainanese Chicken Rice', 'Poached chicken, fragrant rice, cucumber and ginger chilli sauce.', 590, 32, 67, 22, 48, 'chicken')
-const laksa = dish('laksa', 'Singapore Laksa', 'Rice noodles in a coconut broth with prawns, bean sprouts and herbs.', 540, 22, 59, 24, 36, 'laksa')
-const nasi = dish('nasi', 'Nasi Lemak', 'Coconut rice, crispy chicken, sambal, egg and crunchy ikan bilis.', 680, 31, 72, 29, 42, 'nasi')
+const chicken = dish('chicken', 'Hainanese Chicken Rice', 'Poached chicken, fragrant rice, cucumber and ginger chilli sauce.', 590, 32, 67, 22, 48)
+const laksa = dish('laksa', 'Singapore Laksa', 'Rice noodles in a coconut broth with prawns, bean sprouts and herbs.', 540, 22, 59, 24, 36)
+const nasi = dish('nasi', 'Nasi Lemak', 'Coconut rice, crispy chicken, sambal, egg and crunchy ikan bilis.', 680, 31, 72, 29, 42)
 const kaya = dish('kaya', 'Kaya Toast Set', 'Toasted bread with kaya and butter, served with soft-boiled eggs.', 380, 15, 43, 16, 27)
 const beehoon = dish('beehoon', 'Fried Bee Hoon', 'Stir-fried rice vermicelli with vegetables, egg and fried shallots.', 435, 16, 61, 14, 19)
 const prata = dish('prata', 'Roti Prata with Dhal', 'Flaky pan-fried flatbread with a side of warm lentil curry.', 465, 13, 62, 18, 24)

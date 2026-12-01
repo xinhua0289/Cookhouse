@@ -82,8 +82,8 @@ function Menu({ camp, meal, setMeal, votes, onVote }) {
             const count = dish.votes + Number(selected)
             return (
               <article className="dish-card" key={dish.id}>
-                <div className={'dish-photo photo-' + (dish.image ?? 'placeholder')}>
-                  {dish.image ? <img src={`${import.meta.env.BASE_URL}images/${dish.image}.webp`} alt="" /> : <UtensilsCrossed size={42} aria-hidden="true" />}
+                <div className="dish-photo">
+                  <img src={`${import.meta.env.BASE_URL}images/${dish.id}.webp`} alt="" />
                   <div className="calories"><Flame size={15} /> {dish.calories} kcal</div>
                 </div>
                 <div className="dish-content">
